@@ -1,0 +1,5 @@
+﻿RequestID,EmployeeName,LeaveType,DurationDays,Status,RequestDate
+4,Mahmoud,Sick,5,Accepted,2026-11-30
+3,Ahmed,Annual,5,Rejected,2026-11-29
+2,Ahmed,Sick,2,Rejected,2026-11-24
+1,Mahmoud,Annual,4,Accepted,2026-11-16
